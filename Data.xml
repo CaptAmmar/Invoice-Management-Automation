@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Automation>
+	<Execution>
+		<ChangePassword_TC001>
+			<url>https://adactinhotelapp.com/</url>
+			<username>defaultTester</username>
+			<password>defaultTester</password>
+		</ChangePassword_TC001>
+		<ChangePassword_TC001>
+			<url>https://adactinhotelapp.com/</url>
+			<username>defaultTester11</username>
+			<password>defaultTester11</password>
+		</ChangePassword_TC001>
+	</Execution>	
+</Automation>
