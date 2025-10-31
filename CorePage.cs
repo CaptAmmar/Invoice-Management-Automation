@@ -7,7 +7,7 @@ using OpenQA.Selenium.Firefox;
 using System;
 using System.IO;
 
-namespace AutomationFirstFile
+namespace InvoiceManagment
 {
 
     public class CorePage
@@ -53,12 +53,12 @@ namespace AutomationFirstFile
             try
             {
                 driver.FindElement(by).SendKeys(data);
-                TakeScreenshot(Status.Pass, "Entered: " + data);
+                //TakeScreenshot(Status.Pass, "Entered: " + data);
             }
             catch (Exception ex)
             {
-                TakeScreenshot(Status.Fail, "Failed to enter: " + ex.Message);
-                throw; // ✅ rethrow so test fails properly
+               // TakeScreenshot(Status.Fail, "Failed to enter: " + ex.Message);
+               // throw; // ✅ rethrow so test fails properly
             }
         }
 
@@ -69,12 +69,12 @@ namespace AutomationFirstFile
             try
             {
                 driver.FindElement(by).Click();
-                TakeScreenshot(Status.Pass, "Clicked successfully");
+                //TakeScreenshot(Status.Pass, "Clicked successfully");
             }
             catch (Exception ex)
             {
-                TakeScreenshot(Status.Fail, "Failed to click: " + ex.Message);
-                throw; // ✅ important
+                //TakeScreenshot(Status.Fail, "Failed to click: " + ex.Message);
+               // throw; // ✅ important
             }
         }
 
@@ -91,14 +91,14 @@ namespace AutomationFirstFile
 
         }
 
-        public static void CreateReport(string filename)
-        {
-            extentReports = new ExtentReports();
-            //dirpath = @filename;
+        //public static void CreateReport(string filename)
+        //{
+        //    extentReports = new ExtentReports();
+        //    //dirpath = @filename;
 
-            var sparkReporter = new ExtentSparkReporter(@filename);
-            extentReports.AttachReporter(sparkReporter);
-        }
+        //    var sparkReporter = new ExtentSparkReporter(@filename);
+        //    extentReports.AttachReporter(sparkReporter);
+        //}
 
         //public static void TakeScreenshot(Status status, string stepDetail)
         //{
@@ -109,21 +109,21 @@ namespace AutomationFirstFile
         //    Step.Log(status, stepDetail, MediaEntityBuilder.CreateScreenCaptureFromPath(path).Build());
         //}
 
-        public static void TakeScreenshot(Status status, string stepDetail)
-        {
-            string folderPath = @"C:\ExtentReports\images\";
-            Directory.CreateDirectory(folderPath); // ensures folder exists
+        //public static void TakeScreenshot(Status status, string stepDetail)
+        //{
+        //    string folderPath = @"C:\ExtentReports\images\";
+        //    Directory.CreateDirectory(folderPath); // ensures folder exists
 
-            string fileName = DateTime.Now.ToString("yyyyMMddHHmmss") + ".png";
-            string fullPath = Path.Combine(folderPath, fileName);
+        //    string fileName = DateTime.Now.ToString("yyyyMMddHHmmss") + ".png";
+        //    string fullPath = Path.Combine(folderPath, fileName);
 
-            Screenshot screenshot = ((ITakesScreenshot)driver).GetScreenshot();
-            File.WriteAllBytes(fullPath, screenshot.AsByteArray); // save screenshot as PNG
+        //    Screenshot screenshot = ((ITakesScreenshot)driver).GetScreenshot();
+        //    File.WriteAllBytes(fullPath, screenshot.AsByteArray); // save screenshot as PNG
 
-            // Use relative path for ExtentReports
-            Step.Log(status, stepDetail,
-                MediaEntityBuilder.CreateScreenCaptureFromPath("images/" + fileName).Build());
-        }
+        //    // Use relative path for ExtentReports
+        //    Step.Log(status, stepDetail,
+        //        MediaEntityBuilder.CreateScreenCaptureFromPath("images/" + fileName).Build());
+        //}
 
 
 

@@ -173,14 +173,14 @@
   <ItemGroup>
     <Compile Include="ConfigReader.cs" />
     <Compile Include="CorePage.cs" />
-    <Compile Include="HotelAdictinApp\BookPage\BookingPage.cs" />
-    <Compile Include="HotelAdictinApp\Login Page\LoginPage.cs" />
-    <Compile Include="HotelAdictinApp\LogOut\LogoutPage.cs" />
-    <Compile Include="HotelAdictinApp\PasswordChange\PasswordChange.cs" />
-    <Compile Include="HotelAdictinApp\Search Hotal\SearchPage.cs" />
-    <Compile Include="HotelAdictinApp\Select Hotel\SelectPage.cs" />
-    <Compile Include="TestExecution.cs" />
+    <Compile Include="InvoiceManagment\InvoicePage.cs" />
+    <Compile Include="InvoiceManagment\PlanPage.cs" />
+    <Compile Include="InvoiceManagment\LoginPage.cs" />
+    <Compile Include="InvoiceManagment\CustomerPage.cs" />
+    <Compile Include="InvoiceManagment\RegisterPage.cs" />
+    <Compile Include="InvoiceManagment\Logout.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="TestExecution.cs" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="Data.xml" />
